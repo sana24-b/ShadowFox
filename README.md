@@ -1,15 +1,36 @@
-# ShadowFox
+# ShadowFox — AI/ML Task Projects
 
-A collection of task-based work completed as part of the ShadowFox program.
+This repository contains task-based work completed as part of the ShadowFox program.
 
-## Repository Structure
-- `Task2/` — Task 2 files and implementation.
+## Project: Boston House Price Prediction
 
-## Contents
-This repository currently contains the task folder and its related work. Open the folder to view the implementation and supporting files.
+The `Task2/` folder contains a machine-learning regression project that predicts Boston housing prices using a Linear Regression model.
 
-## About
-Maintained as part of my software development learning journey.
+### Workflow
+- Explore and understand the housing dataset.
+- Handle missing values and prepare the features.
+- Split the data into training and testing sets.
+- Train a Linear Regression model.
+- Evaluate predictions using R², MAE, and RMSE.
+- Visualize actual versus predicted house prices.
+
+### Repository Structure
+```text
+ShadowFox/
+├── README.md
+└── Task2/
+    ├── README.md
+    └── taskAI_ML.ipynb
+```
+
+### Run the Notebook
+Open `Task2/taskAI_ML.ipynb` in Jupyter Notebook or Google Colab and follow the cells in order.
+
+### Skills Practiced
+- Python for machine learning
+- Data preprocessing and exploratory analysis
+- Regression modelling
+- Model evaluation and visualization
 
 ---
 **Author:** [sana24-b](https://github.com/sana24-b)
